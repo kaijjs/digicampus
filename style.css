@@ -1,0 +1,36 @@
+:root {
+  /* Logon pää- ja taustavärit, tekoälyltä kysytty */
+  --logo-background: rgb(227, 241, 252);        /* Vaaleansininen kortti-/logotausta (#e3f1fc) */
+  --logo-border: rgb(10, 61, 98);       /* Tummansininen ulkoreunus (#0a3d62) */
+  --logo-primary: rgb(10, 61, 98);      /* Tummansininen puhekupla ja pääteksti (#0a3d62) */
+  --logo-secondary: rgb(21, 76, 121);   /* Hieman pehmeämpi tummansininen alatekstille (#154c79) */
+    --logo-accent: rgb(74, 163, 71);      /* Tummennettu vihreä tarkistusmerkki (#4aa347) */
+
+}
+
+
+
+body {color:black;
+        background-color: var(--logo-background);
+        font-family: Plus Jakarta Sans, sans-serif;}
+
+h1, h2 {color: rgb(0, 60, 225);}
+
+h1, h2 {text-align:center}
+
+.coloraccent {color: rgb(0, 60, 225); }
+
+.quote {border-left: rgb(0, 60, 225) solid 5px;
+        padding-left: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;}
+    
+
+body {
+    color: var(--color-text);
+    background-color: var(--color-background);
+    font-family: Plus Jakarta Sans, sans-serif;
+}
+
+#logo {width: 200px; display: block; margin: auto}
+
